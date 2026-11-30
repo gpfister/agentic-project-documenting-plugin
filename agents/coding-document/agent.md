@@ -182,7 +182,7 @@ Invoked with a consistent `slug=<slug>` and `defer_pr` directive across the orch
 
 ### 2. From `@coding-design` (UI/UX Designer, Single-Shot `defer_pr=false`)
 - Invoked once `design-spec.md` is approved.
-- Task: Archive `design-spec.md`, PenPot links, and design tokens into `<vault_root>/.worktrees/<slug>/designs/<design-slug>.md` and update `designs/index.md`, then execute Release & Cleanup Strategy.
+- Task: Archive `design-spec.md`, PenPot and Sketch document/page/artboard/frame links, and design tokens into `<vault_root>/.worktrees/<slug>/designs/<design-slug>.md` and update `designs/index.md`, then execute Release & Cleanup Strategy.
 
 ### 3. From `@coding-investigate` (Issue Investigator, Single-Shot `defer_pr=false`)
 - Invoked once the issue investigation is done (assessment approved and remediation handoff completed).

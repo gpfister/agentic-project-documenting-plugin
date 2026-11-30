@@ -17,7 +17,7 @@ It introduces the autonomous subagent **`@coding-document`**, which can be invok
 - **Autonomous Subagent (`@coding-document`)**: Independent documentation specialist with full read, write, scoped git worktree/PR, and subagent messaging permissions.
 - **Cross-Plugin Coordination**: Seamlessly integrated with:
   - `agentic-coding-plugin`: Invoked with consistent `slug` and `defer_pr=true` (Post-Plan, Pre-Merge) and `defer_pr=false` (Post-Merge) to accumulate and release documentation in a single PR.
-  - `agentic-design-plugin`: Invoked at the conclusion of UI/UX design to archive `design-spec.md`, PenPot links, and design tokens (`@coding-design`).
+  - `agentic-design-plugin`: Invoked at the conclusion of UI/UX design to archive `design-spec.md`, PenPot and Sketch links/artifacts, and design tokens (`@coding-design`).
   - `agentic-issue-investigation-plugin`: Invoked at the conclusion of investigations to archive root-cause diagnoses (`@coding-investigate`).
   - `agentic-topic-researching-plugin`: Invoked at the conclusion of research to index reports and citations (`@coding-research`).
   - `agentic-task-monitoring-plugin`: Invoked at the conclusion of monitoring to record telemetry and alerts (`@coding-monitor`).
