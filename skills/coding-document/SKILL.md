@@ -27,7 +27,7 @@ The `coding-document` skill orchestrates documentation generation, synchronizati
    - Isolates all `*-obsidian/` edits in `<vault_root>/.worktrees/<slug>` on `docs/<slug>` while keeping `<vault_root>` checked out on `<base>` (`main` or `master`).
    - Supports multi-phase `defer_pr` accumulation (`@coding`) and single-shot release/cleanup (`@coding-design`, `@coding-investigate`, `@coding-research`, `@coding-monitor`, direct invocations).
 6. **Cross-Plugin Lifecycle Coordination**:
-   - Serves as the designated documentation worker for `@coding` (Post-Plan, Pre-Merge, Post-Merge hooks), `@coding-design` (approved UI/UX design specifications, PenPot links, and design tokens), `@coding-investigate` (concluded issue assessments), `@coding-research` (creating/updating topics and subjects), and `@coding-monitor` (telemetry and session alerts).
+   - Serves as the designated documentation worker for `@coding` (Post-Plan, Pre-Merge, Post-Merge hooks), `@coding-design` (approved UI/UX design specifications, PenPot and Sketch links/artifacts, and design tokens), `@coding-investigate` (concluded issue assessments), `@coding-research` (creating/updating topics and subjects), and `@coding-monitor` (telemetry and session alerts).
 
 ---
 
@@ -66,7 +66,7 @@ The `coding-document` skill orchestrates documentation generation, synchronizati
 3. **Post-Merge Hook (`slug=<slug>`, `defer_pr=false`)**: Reuses `<vault_root>/.worktrees/<slug>` on `docs/<slug>`, updates repository git statuses (`agentic-obsidian/git-status.md`), branch topologies, and release changelogs, commits, and executes the Release & Cleanup Strategy.
 
 ### Workflow B: Archiving Multi-Agent Deliverables (Single-Shot, `defer_pr=false`)
-- **From `@coding-design`**: Archives approved `design-spec.md`, PenPot project/file/frame links, component hierarchies, and extracted design tokens into `agentic-obsidian/designs/<design-slug>.md`, and updates `agentic-obsidian/designs/index.md`.
+- **From `@coding-design`**: Archives approved `design-spec.md`, PenPot and Sketch document/page/artboard/frame links, component hierarchies, and extracted design tokens into `agentic-obsidian/designs/<design-slug>.md`, and updates `agentic-obsidian/designs/index.md`.
 - **From `@coding-investigate`**: Formats and stores root-cause analysis and approved `issue-assessment.md` into `agentic-obsidian/investigations/<issue-slug>.md`.
 - **From `@coding-research`**: Records approved research reports into `agentic-obsidian/research/`, creating a new topic/subject or updating an existing one, and updates `agentic-obsidian/research/index.md`.
 - **From `@coding-monitor`**: Documents telemetry metrics, observed streams, error alerts, and container surveillance logs into `agentic-obsidian/monitoring/<service-slug>.md`.

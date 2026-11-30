@@ -170,12 +170,26 @@ def test_coding_design_archival_documented():
     assert "design-spec.md" in skill_content
     assert "agentic-obsidian/designs/" in skill_content
     assert "agentic-obsidian/designs/index.md" in skill_content
+    assert "PenPot" in skill_content
+    assert "Sketch" in skill_content
 
     rules_content = (PLUGIN_ROOT / "rules" / "AGENTS.md").read_text(encoding="utf-8")
     assert "agentic-design-plugin" in rules_content
     assert "@coding-design" in rules_content
     assert "agentic-obsidian/designs/" in rules_content
     assert "agentic-obsidian/designs/index.md" in rules_content
+    assert "PenPot" in rules_content
+    assert "Sketch" in rules_content
+
+    agent_content = (PLUGIN_ROOT / "agents" / "coding-document" / "agent.md").read_text(encoding="utf-8")
+    assert "@coding-design" in agent_content
+    assert "PenPot" in agent_content
+    assert "Sketch" in agent_content
+
+    readme_content = (PLUGIN_ROOT / "README.md").read_text(encoding="utf-8")
+    assert "agentic-design-plugin" in readme_content
+    assert "PenPot" in readme_content
+    assert "Sketch" in readme_content
 
 
 def test_obsidian_worktree_isolation_documented():
